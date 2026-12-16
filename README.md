@@ -1,6 +1,5 @@
 <p align="center">
-    <img src="IMG/logo.jpg" alt="Logo KIMANFER" width="420">
-  <img width="745" height="401" alt="logo" src="https://github.com/user-attachments/assets/...">
+  <img src="IMG/logo.jpg" alt="Logo KIMANFER" width="420">
 </p>
 
 <h1 align="center">KIMANFER · Compro Oro</h1>
@@ -159,9 +158,9 @@ Ejemplo de respuesta de `/api/test`:
 | Nombre | GitHub |
 |---|---|
 | Daymer Pineda | [@usuario](https://github.com/usuario) |
-| Asier Martín | [@usuario](https://github.com/usuario) |
-| Asier Gonzalez | [@asiergonza-19](https://github.com/usuario) |
-| Ibon Fernandez | [@usuario](https://github.com/usuario) |
+| [Nombre compañero] | [@usuario](https://github.com/usuario) |
+| [Nombre compañero] | [@usuario](https://github.com/usuario) |
+
 ---
 
 <p align="center">
