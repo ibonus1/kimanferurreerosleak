@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="IMG/logo.jpg" alt="Logo KIMANFER" width="420">
+    <img src="IMG/logo.jpg" alt="Logo KIMANFER" width="420">
+  <img width="745" height="401" alt="logo" src="https://github.com/user-attachments/assets/...">
 </p>
 
 <h1 align="center">KIMANFER · Compro Oro</h1>
