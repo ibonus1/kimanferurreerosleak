@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Compro Oro - Datos</title>
+
+    <link rel="stylesheet" href="KIMANFER.css">
+
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <img src="IMG/logo_pequeño.jpg" alt="Logo KIMANFER">
+            <span class="logo-text">
+                <strong>KIMANFER</strong>
+            </span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="tiendas.html">Tiendas</a>
+            <a href="api.html">Datos</a>
+            <a href="articulo.html">Artículo</a>
+            <a href="perfil.html">Perfil</a>
+        </nav>
+
+    </header>
+
+
+    <!-- DATOS DE LA API -->
+
+    <main class="container">
+
+        <h1 class="section-title">
+            Datos de la empresa
+        </h1>
+
+        <p class="section-subtitle">
+            Información leída de la base de datos a través de la API
+        </p>
+
+        <!-- Aquí sale un aviso si la API no está arrancada -->
+        <p id="mensaje-api"></p>
+
+
+        <!-- TABLA 1: productos (ruta /api/test, consulta C1) -->
+
+        <h2>Productos de más de 500 €</h2>
+
+        <table class="tabla-oro">
+            <thead>
+                <!-- Cabecera tabla de datos -->
+                <tr>
+                    <th>Producto</th>
+                    <th>Tipo</th>
+                    <th>Precio (€)</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-productos"></tbody>
+        </table>
+
+
+        <!-- TABLA 2: ventas por tipo (ruta /api/ventas, consulta C9) -->
+
+        <h2>Ventas por tipo de producto (julio a diciembre)</h2>
+
+        <table class="tabla-oro">
+            <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th>Unidades vendidas</th>
+                    <th>Facturación (€)</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-ventas"></tbody>
+        </table>
+
+
+        <!-- TABLA 3: mejores clientes (ruta /api/clientes, consulta C10) -->
+
+        <h2>Mejores clientes</h2>
+
+        <table class="tabla-oro">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellidos</th>
+                    <th>Compras</th>
+                    <th>Gasto total (€)</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-clientes"></tbody>
+        </table>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © 2026 Compro Oro · Todos los derechos reservados
+
+    </footer>
+
+    <script src="KIMANFER.js"></script>
+
+    <script>
+        /* =========================================
+           PEDIR LOS DATOS A LA API CON fetch
+           La API devuelve una lista de filas en JSON.
+           Por cada fila creamos un <tr> en la tabla.
+        ========================================= */
+
+        const URL_API = 'http://localhost:3000';
+
+        // Si la API no responde, lo decimos en la página
+        function avisoError(error) {
+            document.getElementById('mensaje-api').innerHTML =
+                '⚠️ No se puede conectar con la API. Comprueba que está arrancada con <strong>node api</strong>.';
+            console.log(error);
+        }
+
+        // 1. Productos (consulta C1)
+        fetch(URL_API + '/api/test')
+            .then(function (respuesta) {
+                return respuesta.json();
+            })
+            .then(function (datos) {
+                let filas = '';
+                datos.forEach(function (fila) {
+                    //reemplazar los nombres de las columnas por nombres de campos de la SELECT
+                    filas += '<tr>' +
+                        '<td>' + fila.descripcion + '</td>' +
+                        '<td>' + fila.tipo + '</td>' +
+                        '<td>' + fila.precio + '</td>' +
+                        '</tr>';
+                });
+                document.getElementById('tabla-productos').innerHTML = filas;
+            })
+            .catch(avisoError);
+
+        // 2. Ventas por tipo (consulta C9)
+        fetch(URL_API + '/api/ventas')
+            .then(function (respuesta) {
+                return respuesta.json();
+            })
+            .then(function (datos) {
+                let filas = '';
+                datos.forEach(function (fila) {
+                    filas += '<tr>' +
+                        '<td>' + fila.tipo + '</td>' +
+                        '<td>' + fila.unidades_vendidas + '</td>' +
+                        '<td>' + fila.facturacion + '</td>' +
+                        '</tr>';
+                });
+                document.getElementById('tabla-ventas').innerHTML = filas;
+            })
+            .catch(avisoError);
+
+        // 3. Mejores clientes (consulta C10)
+        fetch(URL_API + '/api/clientes')
+            .then(function (respuesta) {
+                return respuesta.json();
+            })
+            .then(function (datos) {
+                let filas = '';
+                datos.forEach(function (fila) {
+                    filas += '<tr>' +
+                        '<td>' + fila.nombre + '</td>' +
+                        '<td>' + fila.apellidos + '</td>' +
+                        '<td>' + fila.num_compras + '</td>' +
+                        '<td>' + fila.gasto_total + '</td>' +
+                        '</tr>';
+                });
+                document.getElementById('tabla-clientes').innerHTML = filas;
+            })
+            .catch(avisoError);
+    </script>
+
+</body>
+
+</html>

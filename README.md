@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="IMG/logo.jpg" alt="Logo KIMANFER" width="420">
+  <img src="KIMANFER/IMG/logo.jpg" alt="Logo KIMANFER" width="420">
 </p>
 
 <h1 align="center">KIMANFER · Compro Oro</h1>
@@ -63,26 +63,28 @@ flowchart LR
 ## 📁 Estructura del repositorio
 
 ```
-KIMANFER/
-├── index.html          → Página de inicio
-├── productos.html      → Catálogo de productos
-├── tiendas.html        → Buscador de tiendas
-├── api.html            → Datos de la empresa leídos de la API
-├── articulo.html       → Artículo sobre el oro y calculadora de tasación
-├── perfil.html         → Perfil de usuario
-├── KIMANFER.css        → Estilos
-├── KIMANFER.js         → JavaScript de la web (buscador, calculadora, perfil)
-├── IMG/                → Imágenes y logo
-├── .gitignore          → Evita subir node_modules
-├── api/
-│   └── api.js          → API REST (Node.js + Express)
-└── sql/
-    ├── bdd_del_reto.sql                     → Creación de la BD y las tablas
-    ├── datos_del_reto.sql                   → Datos de prueba
-    ├── consultas_del_reto.sql               → Consultas de selección y filtrado
-    ├── consultas_del_reto_agrupaciones.sql  → Funciones y agrupaciones
-    ├── consultas_joins_del_reto.sql         → Consultas con JOIN
-    └── usuarios_del_reto.sql                → Usuarios, roles y privilegios
+kimanferurreerosleak/
+├── README.md                → Esta presentación
+├── .gitignore               → Evita subir node_modules
+└── KIMANFER/                → Todo el reto
+    ├── index.html           → Página de inicio
+    ├── productos.html       → Catálogo de productos
+    ├── tiendas.html         → Buscador de tiendas
+    ├── api.html             → Datos de la empresa leídos de la API
+    ├── articulo.html        → Artículo sobre el oro y calculadora de tasación
+    ├── perfil.html          → Perfil de usuario
+    ├── KIMANFER.css         → Estilos
+    ├── KIMANFER.js          → JavaScript de la web (buscador, calculadora, perfil)
+    ├── IMG/                 → Imágenes y logo
+    ├── api/
+    │   └── api.js           → API REST (Node.js + Express)
+    └── sql/
+        ├── bdd_del_reto.sql                     → Creación de la BD y las tablas
+        ├── datos_del_reto.sql                   → Datos de prueba
+        ├── consultas_del_reto.sql               → Consultas de selección y filtrado
+        ├── consultas_del_reto_agrupaciones.sql  → Funciones y agrupaciones
+        ├── consultas_joins_del_reto.sql         → Consultas con JOIN
+        └── usuarios_del_reto.sql                → Usuarios, roles y privilegios
 ```
 
 ## 🗄️ La base de datos
@@ -116,14 +118,14 @@ KIMANFER/
 
 ### 1. Crear la base de datos
 1. Arranca **MySQL** en el Panel de Control de XAMPP.
-2. En Workbench, con el usuario `root`, ejecuta en este orden los scripts de la carpeta `sql`:
+2. En Workbench, con el usuario `root`, ejecuta en este orden los scripts de la carpeta `KIMANFER/sql`:
    1. `bdd_del_reto.sql`
    2. `datos_del_reto.sql`
    3. `usuarios_del_reto.sql`
 
 ### 2. Arrancar la API
 ```bash
-cd api
+cd KIMANFER/api
 npm install mysql2 express cors
 node api
 ```
@@ -135,7 +137,7 @@ Conectado a la base de datos urreaerostendut
 > Deja esa ventana abierta: si la cierras, la API se para.
 
 ### 3. Abrir la web
-Abre `api.html` en el navegador y verás los datos de la base de datos.
+Abre `KIMANFER/api.html` en el navegador y verás los datos de la base de datos.
 
 ## 🔌 Rutas de la API
 

@@ -1,0 +1,5 @@
+# Módulos de Node.js: se recuperan con "npm install"
+node_modules/
+
+# Configuración del editor
+.idea/
