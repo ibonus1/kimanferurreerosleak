@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Compro Oro - Artículo</title>
+
+    <link rel="stylesheet" href="KIMANFER.css">
+
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <img src="IMG/logo_pequeño.jpg" alt="Logo KIMANFER">
+            <span class="logo-text">
+                <strong>KIMANFER</strong>
+            </span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="tiendas.html">Tiendas</a>
+            <a href="articulo.html">Artículo</a>
+            <a href="perfil.html">Perfil</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ARTÍCULO -->
+
+    <main class="container">
+
+        <article class="article">
+
+            <!-- IMAGEN PRINCIPAL -->
+
+            <div class="article-cover">
+
+                <img src="IMG/logo.jpg" alt="Logotipo de KIMANFER">
+
+            </div>
+
+
+            <!-- CONTENIDO -->
+
+            <div class="article-content">
+
+                <span class="article-category">
+                    INFORMACIÓN
+                </span>
+
+                <h1>
+                    El valor del oro
+                </h1>
+
+                <p class="article-date">
+                    Información sobre compra y venta de oro
+                </p>
+
+                <p>
+                    El oro es uno de los metales preciosos
+                    más utilizados tanto como inversión
+                    como en joyería.
+                </p>
+
+                <p>
+                    Su valor puede variar dependiendo
+                    de diferentes factores, como su
+                    pureza, peso y precio de mercado.
+                </p>
+
+                <h2>Factores que determinan el precio (Lista)</h2>
+                <ul>
+                    <li><strong>Pureza (Quilates):</strong> El oro de 24k es oro puro (99,9%), mientras que el de 18k
+                        tiene un 75% de pureza.</li>
+                    <li><strong>Peso exacto:</strong> Se mide en gramos mediante básculas homologadas.</li>
+                    <li><strong>Cotización internacional:</strong> El precio varía diariamente según el mercado.</li>
+                </ul>
+
+                <h2>Tabla orientativa de pureza del oro</h2>
+                <table class="tabla-oro">
+                    <thead>
+                        <tr>
+                            <th>Quilates</th>
+                            <th>Pureza (%)</th>
+                            <th>Uso habitual</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>24 Quilates</td>
+                            <td>99,9%</td>
+                            <td>Lingotes y monedas de inversión</td>
+                        </tr>
+                        <tr>
+                            <td>18 Quilates</td>
+                            <td>75,0%</td>
+                            <td>Alta joyería</td>
+                        </tr>
+                        <tr>
+                            <td>14 Quilates</td>
+                            <td>58,5%</td>
+                            <td>Joyería de uso diario</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Calculadora de tasación rápida</h2>
+                <div class="calculadora-box">
+                    <label for="gramos-oro">Peso en gramos:</label>
+                    <input type="number" id="gramos-oro" placeholder="Ej: 15" min="1">
+
+                    <label for="pureza-oro">Pureza:</label>
+                    <select id="pureza-oro">
+                        <option value="1">24k (99,9%)</option>
+                        <option value="0.75" selected>18k (75%)</option>
+                        <option value="0.585">14k (58,5%)</option>
+                    </select>
+
+                    <button type="button" class="btn" onclick="calcularValorOro()">Calcular valor</button>
+                    <p id="resultado-tasacion"></p>
+                </div>
+
+                <h2>
+                    ¿Dónde vender oro?
+                </h2>
+
+                <p>
+                    Si quieres vender una pieza de oro,
+                    es importante conocer su pureza y
+                    comparar diferentes establecimientos.
+                </p>
+
+                <p>
+                    Consulta las tiendas disponibles
+                    y encuentra el establecimiento más
+                    cercano.
+                </p>
+
+
+                <!-- MAPA -->
+
+                <div class="map">
+
+                    <div class="map-marker">
+
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.184444444444!2d-2.6339901!3d43.1684606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd55a5f5f5f5f5f5f%3A0xd55a5f5f5f5f5f5f!2sTiendas+de+Oro+Durango!5e0!3m2!1sen!2s"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    </div>
+
+                </div>
+
+
+                <h2>
+                    Encuentra tu tienda
+                </h2>
+
+                <p>
+                    Puedes consultar nuestra sección
+                    de tiendas para encontrar diferentes
+                    establecimientos de compra y venta
+                    de oro.
+                </p>
+
+
+                <a href="tiendas.html" class="btn">
+                    Buscar tiendas
+                </a>
+
+            </div>
+
+        </article>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © 2026 Compro Oro · Todos los derechos reservados
+
+    </footer>
+    
+    <script src="KIMANFER.js"></script>
+</body>
+
+</html>
