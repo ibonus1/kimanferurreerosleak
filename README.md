@@ -21,21 +21,21 @@
 
 ---
 
-## 👋 Bienvenido
+##  Bienvenido/a
 
 Este repositorio contiene el **reto de Bases de Datos y Desarrollo Web** de 1.º de ASIR. Hemos creado la web de **KIMANFER**, una cadena de joyerías de oro con tiendas en Navarra, y su base de datos **`urreaerostendut`** (del euskera *urrea erosten dut*, "compro oro").
 
 La web muestra información real de la base de datos: productos, ventas y mejores clientes. Para eso, una **API hecha con Node.js** recibe las peticiones de la web, ejecuta las consultas SQL y devuelve los datos en JSON.
 
-## ✨ Qué incluye
+##  Qué incluye
 
-- 🗄️ **Base de datos completa**: 9 tablas relacionadas, con claves primarias y foráneas y datos de prueba coherentes.
-- 🔎 **27 consultas SQL**: filtros, funciones de agregado, `GROUP BY`, `HAVING`, `INNER JOIN` y `LEFT JOIN`.
-- 🔐 **Usuarios y roles** con el principio de mínimo privilegio.
-- 🔌 **API REST** con Node.js y Express, que devuelve los datos en formato JSON.
-- 🌐 **Web** en HTML, CSS y JavaScript que muestra los datos de la API.
+-  **Base de datos completa**: 9 tablas relacionadas, con claves primarias y foráneas y datos de prueba coherentes.
+-  **27 consultas SQL**: filtros, funciones de agregado, `GROUP BY`, `HAVING`, `INNER JOIN` y `LEFT JOIN`.
+-  **Usuarios y roles** con el principio de mínimo privilegio.
+-  **API REST** con Node.js y Express, que devuelve los datos en formato JSON.
+-  **Web** en HTML, CSS y JavaScript que muestra los datos de la API.
 
-## 🌐 Páginas de la web
+##  Páginas de la web
 
 | Página | Qué ofrece |
 |---|---|
@@ -46,7 +46,7 @@ La web muestra información real de la base de datos: productos, ventas y mejore
 | **Artículo** (`articulo.html`) | Qué factores marcan el precio del oro, tabla de purezas y calculadora de tasación rápida |
 | **Perfil** (`perfil.html`) | Formulario con los datos del usuario |
 
-## 🏗️ Cómo funciona
+##  Cómo funciona
 
 ```mermaid
 flowchart LR
@@ -60,7 +60,7 @@ flowchart LR
 2. La API se conecta a MariaDB con el usuario `web` (solo lectura) y ejecuta la consulta.
 3. La API devuelve las filas en JSON y la página las coloca en tablas.
 
-## 📁 Estructura del repositorio
+##  Estructura del repositorio
 
 ```
 kimanferurreerosleak/
@@ -87,7 +87,7 @@ kimanferurreerosleak/
         └── usuarios_del_reto.sql                → Usuarios, roles y privilegios
 ```
 
-## 🗄️ La base de datos
+##  La base de datos
 
 | Tabla | Qué guarda |
 |---|---|
@@ -109,7 +109,7 @@ kimanferurreerosleak/
 | `dependiente1` | `rol_dependiente` | Consultar todo y registrar clientes y compras, desde la red local |
 | `web` | `rol_web` | Solo consultar (`SELECT`). Es el que usa la API |
 
-## 🚀 Cómo ponerlo en marcha
+##  Cómo ponerlo en marcha
 
 ### Requisitos
 - [XAMPP](https://www.apachefriends.org/es/) (MariaDB)
@@ -139,7 +139,7 @@ Conectado a la base de datos urreaerostendut
 ### 3. Abrir la web
 Abre `KIMANFER/api.html` en el navegador y verás los datos de la base de datos.
 
-## 🔌 Rutas de la API
+##  Rutas de la API
 
 | Ruta | Devuelve |
 |---|---|
@@ -155,7 +155,7 @@ Ejemplo de respuesta de `/api/test`:
 ]
 ```
 
-## 👥 Equipo
+##  Equipo
 
 | Nombre | GitHub |
 |---|---|
