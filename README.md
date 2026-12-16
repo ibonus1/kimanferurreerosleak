@@ -162,7 +162,7 @@ Ejemplo de respuesta de `/api/test`:
 | Daymer Pineda | [@usuario](https://github.com/usuario) |
 | Asier Martinez | [@usuario](https://github.com/usuario) |
 | Asier Gonzales | [@usuario](https://github.com/usuario) |
-| Ibon Fernandez | [@usuario](https://github.com/usuario) |
+| Ibon Fernandez | [@usuario](https://github.com/ibonus1) |
 
 
 ---
