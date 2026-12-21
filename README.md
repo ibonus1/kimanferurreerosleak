@@ -23,7 +23,7 @@
 
 ##  Bienvenido/a
 
-Este repositorio contiene el **reto de Bases de Datos y Desarrollo Web** de 1.º de ASIR. Hemos creado la web de **KIMANFER**, una cadena de joyerías de oro con tiendas en Navarra, y su base de datos **`urreaerostendut`** (del euskera *urrea erosten dut*, "compro oro").
+Este repositorio contiene el **reto de Bases de Datos y Desarrollo Web** de 1.º de ASIR. Hemos creado la web de **KIMANFER**, una cadena de joyerías de oro con tiendas en Navarra, y su base de datos **`kimanfer`** (del euskera *urrea erosten dut*, "compro oro").
 
 La web muestra información real de la base de datos: productos, ventas y mejores clientes. Para eso, una **API hecha con Node.js** recibe las peticiones de la web, ejecuta las consultas SQL y devuelve los datos en JSON.
 
@@ -51,7 +51,7 @@ La web muestra información real de la base de datos: productos, ventas y mejore
 ```mermaid
 flowchart LR
     A[Navegador<br>api.html] -- "fetch: pide datos" --> B[API REST<br>Node.js + Express<br>puerto 3000]
-    B -- "consulta SQL<br>(usuario web)" --> C[(MariaDB<br>urreaerostendut)]
+    B -- "consulta SQL<br>(usuario web)" --> C[(MariaDB<br>kimanfer)]
     C -- "filas" --> B
     B -- "JSON" --> A
 ```
