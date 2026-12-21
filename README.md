@@ -105,7 +105,7 @@ kimanferurreerosleak/
 
 | Usuario | Rol | Puede hacer |
 |---|---|---|
-| `gerente` | `rol_admin` | Todo, pero solo en la base de datos `urreaerostendut` |
+| `gerente` | `rol_admin` | Todo, pero solo en la base de datos `kimanfer` |
 | `dependiente1` | `rol_dependiente` | Consultar todo y registrar clientes y compras, desde la red local |
 | `web` | `rol_web` | Solo consultar (`SELECT`). Es el que usa la API |
 
@@ -132,7 +132,7 @@ node api
 Tiene que aparecer:
 ```
 API escuchando en http://localhost:3000/api/test
-Conectado a la base de datos urreaerostendut
+Conectado a la base de datos kimanfer
 ```
 > Deja esa ventana abierta: si la cierras, la API se para.
 
