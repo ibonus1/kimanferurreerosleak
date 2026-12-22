@@ -160,7 +160,7 @@ Ejemplo de respuesta de `/api/test`:
 | Nombre | GitHub |
 |---|---|
 | Daymer Pineda | [srdaynestroxx@usuario](https://github.com/srdaynestroxx) |
-| Asier Martinez | [@usuario](https://github.com/usuario) |
+| Asier Martinez | [asierm16@usuario](https://github.com/usuario) |
 | Asier Gonzales | [asiergonza-19@usuario](https://github.com/asiergonza-19) |
 | Ibon Fernandez | [ibonus1@usuario](https://github.com/ibonus1) |
 
